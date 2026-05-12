@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
   nav.innerHTML = `
     <div class="d-flex flex-column">
       <a href="#" class="text-primary fw-medium text-decoration-none" style="font-size:13px;">Use cases</a>
-      <span class="text-secondary" style="font-size:12px;">UI design</span>
+      <p class="text-secondary" style="font-size:12px;">UI design</p>
     </div>
     <div class="d-flex flex-column">
       <a href="#" class="text-primary fw-medium text-decoration-none" style="font-size:13px;">Explore</a>
@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
     <div class="d-flex flex-column">
       <a href="#" class="text-primary fw-medium text-decoration-none" style="font-size:13px;">Resources</a>
-      <span class="text-secondary" style="font-size:12px;">Blog</span>
+      <p class="text-secondary" style="font-size:12px;">Blog</p>
     </div>
   `;
 
