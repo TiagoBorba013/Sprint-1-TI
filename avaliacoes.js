@@ -40,7 +40,13 @@ function enviarAvaliacao() {
         notaSelecionada = 0;
         document.getElementById("comentario").value = "";
         pintarEstrelas(0);
+        
+         setTimeout(function () {
+        mensagem.style.display = "none";
+    }, 30000); 
+
     };
+    
 
     xhr.onerror = function () {
         alert("Erro ao enviar. Verifique se o JSON Server está rodando!");
