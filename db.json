@@ -1,0 +1,17 @@
+{
+  "avaliacoes": [
+    {
+      "nota": 5,
+      "comentario": "",
+      "data": "15/05/2026",
+      "id": "8N7dVkoCGFg"
+    },
+    {
+      "nota": 4,
+      "comentario": "",
+      "data": "15/05/2026",
+      "id": "529a5EfGaic"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
